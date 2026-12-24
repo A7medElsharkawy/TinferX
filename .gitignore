@@ -8,4 +8,5 @@ venv/
 *.safetensors
 models/
 !tinferx/models/
-.PLAN.md
+PLAN.md
+CLAUDE.md
