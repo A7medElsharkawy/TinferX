@@ -39,8 +39,8 @@ Status: ⬜ not started · 🟡 in progress · ✅ done
 - [ ] The decoder-only transformer
 - [ ] Qwen3's architecture
 - [ ] RoPE (rotary position embedding)
-- [ ] RMSNorm
-- [ ] SwiGLU
+- [*] RMSNorm
+- [*] `SwiGLU`
 - [ ] GQA (grouped-query attention)
 
 **Resources**
