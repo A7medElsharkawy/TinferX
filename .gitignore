@@ -10,3 +10,4 @@ models/
 !tinferx/models/
 PLAN.md
 CLAUDE.md
+tinferx/main.py
