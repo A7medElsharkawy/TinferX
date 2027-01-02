@@ -1,8 +1,11 @@
-"""
-Sequence: one request. Token ids, number of prompt tokens, status
-(WAITING / RUNNING / FINISHED), block_table, sampling params.
+from copy import copy
+from enum import Enum, auto
+from itertools import count
 
-Build step 3 · Week 1 (see PLAN.md)
-"""
 
-# TODO: write this yourself first, then compare with nano-vllm.
+class SequenceType(Enum):
+    """Enum for sequence types."""
+
+    WAITING = auto()
+    RUNNING = auto()
+    FINISHED = auto()
